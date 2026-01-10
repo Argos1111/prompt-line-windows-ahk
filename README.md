@@ -1,18 +1,20 @@
-# prompt-line-windows-ahk
+# Prompt Line Windows(AutoHotKey version)
 
-Prompt Line（macOSアプリ）の最小構成を、Windows向けにAutoHotkey v2.0で再実装したものです。  
-ホットキーで入力ウィンドウを呼び出し、前のアプリに貼り付けるまでを提供します。
+Prompt Line（macOS向けアプリ）の最小構成を、Windows向けにAutoHotkey v2.0で再実装したものです。  
+ホットキーで入力ウィンドウを呼び出し、ウィンドウ内に書いた内容を直前のアプリに貼り付けることが可能です。日本語入力で不便があるターミナルや、Enterで送信されてしまうアプリで便利です。
 
-## 本家との関係
+![デモ](prompt_line_win_ahk.gif)
+
+## 基プロジェクトとの関係
 - 本家: https://github.com/nkmr-jp/prompt-line
-- 本リポジトリは非公式であり、本家とは別プロジェクトとなります。
+- 本プロジェクトは上記「Prompt Line」に着想を得て独自に作成したものであり、本家とは別プロジェクトとなります。
 - 実装範囲は最小構成（入力ウィンドウ＋貼り付け）のみで、履歴/検索/高度な連携機能は含みません。
 
 ## 必要要件
 - Windows 10/11
 - AutoHotkey v2.0（v1.1とは互換性がありません、AHKで実行する場合のみ必要）
 
-## 使い方
+## 実行方法
 ### exeで実行する場合（推奨）
 1. `prompt-line-ahkver.exe` を実行します。
 
@@ -20,10 +22,12 @@ Prompt Line（macOSアプリ）の最小構成を、Windows向けにAutoHotkey v
 1. AutoHotkey v2.0をインストールします。
 2. `prompt-line-ahkver.ahk` を実行します。
 
-### 既定ホットキー
+※自分でさらにカスタマイズしたい場合は後者をご利用ください。
+
+## 使い方
 - 入力ウィンドウを開く: `Ctrl+Shift+Space`
-- 貼り付け: Enter（デフォルトボタン）または `Paste (Ctrl+Enter)` をクリック
-- 閉じる: `Esc` または `Cancel (Esc)`
+- 貼り付け: `Ctrl+Enter`
+- 閉じる: `Esc`
 - テーマ切替（ライト/ダーク）: `Ctrl+Shift+T`
 
 ### テーマ/フォント
